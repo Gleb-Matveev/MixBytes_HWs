@@ -1,0 +1,9 @@
+ed25519_pubkey#8e81278a pubkey:bits256 = SigPubKey;
+
+validator_addr#73 public_key:SigPubKey weight:uint64 adnl_addr:bits256 = ValidatorDescr;
+
+validators_ext#12 utime_since:uint32 utime_until:uint32 
+  total:(## 16) main:(## 16) { main <= total } { main >= 1 } 
+  total_weight:uint64 list:(HashmapE 16 ValidatorDescr) = ValidatorSet;
+
+_ cur_validators:ValidatorSet = ConfigParam 34;

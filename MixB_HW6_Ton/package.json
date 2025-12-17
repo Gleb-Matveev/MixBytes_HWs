@@ -1,0 +1,26 @@
+{
+  "name": "hw6_ton",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Output a list of validators for the latest epoch to the console for one of the following networks: Polkadot (relay chain), **TON**, Solana.  With additional data for each validator: stake size, statistics (depending on the network)",
+  "main": " index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ton-community/tlb-parser": "^0.1.5",
+    "@ton/core": "^0.62.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "ton": "^13.9.0"
+  },
+  "devDependencies": {
+    "@ton-community/tlb-codegen": "^2.0.0-beta.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0"
+  }
+}
